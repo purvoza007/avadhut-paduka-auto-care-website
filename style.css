@@ -34,3 +34,81 @@ h1{font-size:clamp(48px,6.1vw,76px);font-weight:700;margin:26px 0 22px}h1 span,h
 @media(max-width:650px){.site-header{height:70px}.brand-mark{width:38px;height:38px}.brand-name{font-size:11px}.nav-links{display:none;position:absolute;top:69px;left:0;right:0;background:#0b1a2a;padding:20px 7%;border-bottom:1px solid var(--line);flex-direction:column;gap:18px}.nav-links.nav-open{display:flex}.menu-toggle{display:block;margin-left:12px}.header-call{margin-left:auto;font-size:10px}.hero{padding-top:65px;padding-bottom:75px}.hero h1{font-size:51px}.hero-intro{font-size:13px}.trust-line{gap:8px;font-size:9px;flex-wrap:wrap;margin-top:30px}.hero-visual{height:330px}.car-card{padding:15px 16px 14px}.car-art{margin:4px -12px}.chip-top{right:-2px;top:7px}.chip-bottom{left:-3px;bottom:4px}.float-chip{padding:9px 11px}.hero-bottom{font-size:7px;letter-spacing:1px}.section-heading{display:block}.section-heading>p{margin-top:20px}.section-heading h2,.about-copy h2{font-size:43px}.service-grid{grid-template-columns:1fr 1fr;gap:10px}.service-card{padding:19px 16px;min-height:235px}.service-card h3{font-size:17px}.service-card p{font-size:10px}.service-index{right:15px;top:22px}.about{grid-template-columns:1fr;gap:35px;padding:45px 0 85px}.about-visual{height:310px}.about-ring{width:220px;height:220px}.about-symbol{font-size:70px}.about-copy>p{font-size:12px}.benefit-list{gap:13px}.cta-section{padding-bottom:75px}.cta-panel{padding:45px 8%}.cta-decoration{font-size:110px;right:7%}.contact{padding-bottom:70px}.contact-grid{grid-template-columns:1fr}.contact-card{min-height:150px}.footer{padding:23px 5%;flex-wrap:wrap}.footer>p{order:3;width:100%}.footer>span{font-size:8px}}
 @media(max-width:390px){.service-grid{grid-template-columns:1fr}.service-card{min-height:210px}.header-call{padding:8px 10px}.brand{gap:8px}.brand-name{font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+
+
+/* MOBILE ONLY - HORIZONTAL OVERFLOW FIX */
+@media (max-width: 650px) {
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden !important;
+    }
+
+    .section-wrap {
+        width: calc(100% - 32px);
+        max-width: 100%;
+    }
+
+    .site-header {
+        width: 100%;
+        max-width: 100%;
+        padding-inline: 12px;
+    }
+
+    .hero {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .car-card {
+        width: calc(100% - 24px);
+        max-width: 100%;
+        transform: none;
+    }
+
+    .orbit {
+        max-width: 100%;
+        pointer-events: none;
+    }
+
+    .chip-top {
+        right: 5px;
+    }
+
+    .chip-bottom {
+        left: 5px;
+    }
+
+    .hero-bottom {
+        width: 100%;
+        padding-inline: 12px;
+        gap: 10px;
+    }
+
+    .ambient-one {
+        left: -240px;
+    }
+
+    .ambient-two {
+        display: none;
+    }
+
+    .cta-panel {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .footer {
+        width: 100%;
+        max-width: 100%;
+    }
+}
