@@ -168,3 +168,25 @@ h1{font-size:clamp(48px,6.1vw,76px);font-weight:700;margin:26px 0 22px}h1 span,h
     }
 }
 
+.location-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.location-card:hover {
+    transform: translateY(-4px);
+    border-color: #48d9d5;
+}
+
+.location-card strong {
+    color: inherit;
+}
+
+.location-card:focus-visible {
+    outline: 2px solid #48d9d5;
+    outline-offset: 4px;
+}
